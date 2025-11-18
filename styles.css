@@ -127,7 +127,6 @@ body {
     color: white;
     padding: 100px 0 120px;
     overflow: hidden;
-    background-blend-mode: overlay;
 }
 
 .hero::before {
@@ -137,7 +136,9 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(30, 58, 138, 0.85);
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
     pointer-events: none;
 }
 
